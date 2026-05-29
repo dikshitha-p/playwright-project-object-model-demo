@@ -56,3 +56,8 @@ async gotologinPage() {
  }
 
     }
+
+// git clone, add origin, push, pull, commit, etc commands will work with the new account after changing the git config.
+// To change git account use 
+// git config --global user.name "Dikshitha Madhuri P"
+// git config --global user.email "dikshithamallikarjuna@gmail.com" 
